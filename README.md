@@ -1,5 +1,6 @@
-# To Do App
+&#x20;Programming Assignments and tasks For GDG
 
+<<<<<<< HEAD
 A small C# console todo application  using OOP and saves tasks in a JSON file so they remain available after the app closes.
 
 ## Features
@@ -63,3 +64,5 @@ the file operations in `TodoStorage` use `try` /`catch` to handle invalid JSON f
 <img width="571" height="1079" alt="image" src="https://github.com/user-attachments/assets/6c4cc728-aa3a-48c6-9614-41c35fa202f8" />
 
 <img width="356" height="307" alt="image" src="https://github.com/user-attachments/assets/336bc374-188c-4658-a3ea-05dbf803bdeb" />
+=======
+>>>>>>> 34040f4 (Organize repository by sessions)
